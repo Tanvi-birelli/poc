@@ -1,0 +1,28 @@
+import base64
+import io
+import numpy as np
+import easyocr
+from PIL import Image, ImageOps
+
+B64 = "data:image/png;base64, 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"
+
+# decode
+b64 = B64.split(",", 1)[1].strip()
+img = Image.open(io.BytesIO(base64.b64decode(b64))).convert("L")
+
+# upscale
+w, h = img.size
+img = img.resize((w * 4, h * 4), Image.LANCZOS)
+
+# invert if dark background
+if np.array(img).mean() < 128:
+    img = ImageOps.invert(img)
+
+img = ImageOps.autocontrast(img)
+arr = np.array(img)
+
+print("Running EasyOCR...")
+reader = easyocr.Reader(['en'], gpu=False)
+results = reader.readtext(arr, allowlist='0123456789+', detail=0)
+print("Raw results:", results)
+print("Phone:", "".join(results))

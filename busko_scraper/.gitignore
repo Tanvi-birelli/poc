@@ -1,0 +1,103 @@
+# ------------------------------
+# Python
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------
+# Virtual Environment
+# ------------------------------
+venv/
+.env/
+.venv/
+env/
+
+# ------------------------------
+# Environment Variables
+# ------------------------------
+.env
+
+# ------------------------------
+# Logs
+# ------------------------------
+*.log
+
+# ------------------------------
+# OS Files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# IDE / Editor
+# ------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ------------------------------
+# FastAPI / Uvicorn
+# ------------------------------
+*.pid
+
+# ------------------------------
+# Testing / Coverage
+# ------------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ------------------------------
+# Build / Distribution
+# ------------------------------
+build/
+dist/
+*.egg-info/
+
+# ------------------------------
+# Jupyter (if you use later)
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# ML / Embeddings / Data (important)
+# ------------------------------
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Large datasets / scraped data
+# (ignore contents but allow the shared snapshot through)
+data/*
+!data/yapo_listings.sql.gz
+datasets/
+*.csv
+
+# ------------------------------
+# Secrets / API Keys
+# ------------------------------
+secrets.json
+config.json
+
+# ------------------------------
+# Misc
+# ------------------------------
+*.sqlite3
+
+# Chrome scraper profile (DataDome cookies — never commit)
+chrome_profile/
+downloaded_files/
+
+# Generated debug/test outputs
+debug_first_detail.html
+debug_phone_image.png
+ocr_step_*.png
+chileautos_output.json
+*.bak
+# ------------------------------
+# Local dev / personal test scripts
+# ------------------------------
+test_similarity.py

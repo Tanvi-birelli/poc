@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment / secrets
+.env
+
+# Chrome profiles
+chrome_profile/
+chrome_profile_stealth/
+downloaded_files/
+
+# Scraped data / output JSON
+*.json
+*.log
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Debug outputs
+*.png
+*.html
+*.bak
